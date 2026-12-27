@@ -122,3 +122,67 @@ python bot.py
 
 **Note:** This project uses screen coordinates for mouse automation. The coordinates may need to be adjusted according to your screen resolution and WhatsApp window layout.
 
+## 🧠 Learning Journey & Development
+
+This project was inspired by a WhatsApp automation tutorial by **CodeWithHarry**.
+
+I followed the tutorial to understand how Python can interact with desktop applications and automate repetitive tasks. Instead of simply copying the code, I worked through the implementation, understood the logic, tested different parts, and made changes to adapt the project to my requirements.
+
+### My Contributions & Customisations
+
+- Replaced the tutorial's OpenAI API implementation with Google's Gemini API.
+- Integrated the Google Gen AI SDK to generate responses.
+- Created custom system instructions to make replies sound more natural and conversational.
+- Added support for English, Hindi, and Hinglish responses.
+- Used regular expressions to validate copied WhatsApp chat history.
+- Added clipboard clearing before copying new chat data to avoid using stale clipboard content.
+- Added PyAutoGUI's failsafe mechanism for emergency stopping.
+- Debugged and tested the interaction between WhatsApp, Python automation, and the Gemini API.
+
+I also used AI assistance during development to understand unfamiliar concepts, troubleshoot errors, and improve the implementation.
+
+## 🧩 Challenges & What I Learned
+
+Building this project helped me understand several concepts beyond basic Python programming.
+
+Some of the challenges I encountered were:
+
+- **API Integration:** Understanding how to connect Python with an external AI model and retrieve generated responses.
+- **Environment Variables:** Learning how to store and access API keys securely using `.env` files.
+- **Clipboard Handling:** Understanding how to copy, clear, and retrieve clipboard data.
+- **Desktop Automation:** Working with mouse movements, clicks, keyboard shortcuts, and screen coordinates using PyAutoGUI.
+- **Regular Expressions:** Validating copied WhatsApp messages using patterns.
+- **Debugging:** Handling unexpected clipboard content, automation errors, and API availability issues.
+
+## ⚠️ Current Limitations
+
+This is a beginner-level learning project and is not intended to be a production-ready automation tool.
+
+- It relies on fixed screen coordinates, so changes in screen layout may affect its functionality.
+- Message detection is based on a basic sender-name check and may not work reliably in every situation.
+- Duplicate replies may occur because robust message tracking has not yet been implemented.
+- The bot currently sends generated replies automatically without a manual approval step.
+- It requires WhatsApp to remain open and accessible on the desktop.
+
+**Safety note:** Test the bot carefully in a controlled conversation. Do not use it unattended, as it may send an incorrect or repeated reply.
+
+## 👩‍💻 About Me
+
+**Kritika Upadhyay**
+
+First-year Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning.
+
+Currently exploring Python, C programming, AI/ML, and software development through hands-on projects.
+
+- **GitHub:** [Kritika-Upadhyay](https://github.com/Kritika-Upadhyay)
+- **LinkedIn:** [Kritika Upadhyay](https://linkedin.com/in/kritika-u-131189421)
+
+## 🙌 Acknowledgements
+
+- **CodeWithHarry** – For the original tutorial that inspired this project and helped me understand the fundamentals of WhatsApp automation.
+- **Google Gemini API** – For AI-powered response generation.
+- **ChatGPT** – For assistance with understanding concepts, debugging, and improving the implementation.
+
+---
+
+*Built as a learning project to explore Python automation and AI integration. More improvements may come as I continue learning.*
