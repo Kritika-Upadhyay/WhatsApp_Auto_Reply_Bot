@@ -1,6 +1,7 @@
 from Client import generate_response
 import pyautogui
 import time
+import re
 import pyperclip
 import keyboard
 
@@ -23,7 +24,7 @@ time.sleep(1) # Wait for 1 second to ensure the click is registered
 
 while True:
     last_processed_message = ""
-    
+
     # Emergency Stop
     if keyboard.is_pressed('esc'):
         print("Stopping chatbot...")
@@ -37,12 +38,16 @@ while True:
     pyautogui.mouseUp(button='left')
 
     # Step 3: Copy the selected text to the clipboard
+    pyperclip.copy("")
     pyautogui.hotkey('ctrl', 'c')
     pyautogui.click(1138, 481)
     time.sleep(2) # Wait for 2 second to ensure the copy command is completed
 
     # Step 4: Retrieve the text from the clipboard and store it in a variable
     chat_history = pyperclip.paste()
+    if not re.search(r'^\[\d{1,2}:\d{2}\s?(?:AM|PM),\s?\d{1,2}/\d{1,2}/\d{4}\]\s+.+?:', chat_history, re.MULTILINE):
+        print("No valid WhatsApp chat found. Skipping...")
+        continue
 
     # Step 5: Print the copied text to verify
     print(chat_history)
@@ -59,8 +64,8 @@ while True:
         time.sleep(1) # Wait for 1 second to ensure the click is registered
 
         # Step 8: Paste the text
-        # pyautogui.hotkey('ctrl', 'v')
-        # time.sleep(1) # Wait for 1 second to ensure the paste command is completed
+        pyautogui.hotkey('ctrl', 'v')
+        time.sleep(1) # Wait for 1 second to ensure the paste command is completed
 
-        # # Step 9: Press Enter
-        # pyautogui.press('enter')
+        # Step 9: Press Enter
+        pyautogui.press('enter')
