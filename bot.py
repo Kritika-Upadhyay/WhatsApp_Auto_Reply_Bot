@@ -2,6 +2,7 @@ from Client import generate_response
 import pyautogui
 import time
 import pyperclip
+import keyboard
 
 
 def is_last_message_from_sender(chat_log, sender_name = "🖤Kritika 크리티카🩷"):
@@ -19,6 +20,11 @@ pyautogui.click(1183, 1047)
 time.sleep(1) # Wait for 1 second to ensure the click is registered
 
 while True:
+    # Emergency Stop
+    if keyboard.is_pressed('esc'):
+        print("Stopping chatbot...")
+        break
+    time.sleep(0.5)
 
     # Step 2: Select the conversation
     pyautogui.moveTo(741, 280)
