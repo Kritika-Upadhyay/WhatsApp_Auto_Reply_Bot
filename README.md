@@ -4,6 +4,8 @@ An AI-powered WhatsApp auto-reply bot built using Python and Google's Gemini API
 
 This project was created as a hands-on learning experience to explore Python automation, API integration, and working with AI models.
 
+---
+
 ## 📸 Demo & Screenshots
 
 Visual demonstrations of the project can be added here.
@@ -22,6 +24,8 @@ Visual demonstrations of the project can be added here.
 
 ![Bot running in the terminal](assets/screenshots/terminal-output.png)
 
+---
+
 ## ✨ Features
 
 - **AI-Powered Replies:** Uses Google's Gemini API to generate contextual responses.
@@ -31,6 +35,8 @@ Visual demonstrations of the project can be added here.
 - **Clipboard Integration:** Uses Pyperclip to copy chat history and paste generated replies.
 - **Chat Validation:** Uses regular expressions to check whether the copied text contains a valid WhatsApp chat format.
 - **Emergency Stop:** Includes PyAutoGUI's failsafe feature to stop automation by moving the cursor to the top-left corner of the screen.
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -45,6 +51,8 @@ Visual demonstrations of the project can be added here.
 | Regular Expressions (`re`) | WhatsApp chat validation |
 | Keyboard | Keyboard input detection |
 
+---
+
 ## ⚙️ How It Works
 
 The bot follows a simple workflow:
@@ -58,6 +66,8 @@ The bot follows a simple workflow:
 7. Copies the reply to the clipboard.
 8. Pastes and sends the reply on WhatsApp.
 
+---
+
 ## 📂 Project Structure
 
 ```text
@@ -69,6 +79,8 @@ WhatsApp_Auto_Reply_Bot/
 ├── .gitignore          # Excludes sensitive and unnecessary files
 └── README.md
 ```
+
+---
 
 ## 🚀 Getting Started
 
@@ -122,11 +134,15 @@ python bot.py
 
 **Note:** This project uses screen coordinates for mouse automation. The coordinates may need to be adjusted according to your screen resolution and WhatsApp window layout.
 
+---
+
 ## 🧠 Learning Journey & Development
 
 This project was inspired by a WhatsApp automation tutorial by **CodeWithHarry**.
 
 I followed the tutorial to understand how Python can interact with desktop applications and automate repetitive tasks. Instead of simply copying the code, I worked through the implementation, understood the logic, tested different parts, and made changes to adapt the project to my requirements.
+
+---
 
 ### My Contributions & Customisations
 
@@ -141,6 +157,8 @@ I followed the tutorial to understand how Python can interact with desktop appli
 
 I also used AI assistance during development to understand unfamiliar concepts, troubleshoot errors, and improve the implementation.
 
+---
+
 ## 🧩 Challenges & What I Learned
 
 Building this project helped me understand several concepts beyond basic Python programming.
@@ -154,6 +172,8 @@ Some of the challenges I encountered were:
 - **Regular Expressions:** Validating copied WhatsApp messages using patterns.
 - **Debugging:** Handling unexpected clipboard content, automation errors, and API availability issues.
 
+---
+
 ## ⚠️ Current Limitations
 
 This is a beginner-level learning project and is not intended to be a production-ready automation tool.
@@ -166,6 +186,8 @@ This is a beginner-level learning project and is not intended to be a production
 
 **Safety note:** Test the bot carefully in a controlled conversation. Do not use it unattended, as it may send an incorrect or repeated reply.
 
+---
+
 ## 👩‍💻 About Me
 
 **Kritika Upadhyay**
@@ -176,6 +198,8 @@ Currently exploring Python, C programming, AI/ML, and software development throu
 
 - **GitHub:** [Kritika-Upadhyay](https://github.com/Kritika-Upadhyay)
 - **LinkedIn:** [Kritika Upadhyay](https://linkedin.com/in/kritika-u-131189421)
+
+---
 
 ## 🙌 Acknowledgements
 
