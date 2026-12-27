@@ -111,7 +111,7 @@ Activate it on Windows:
 ### 4. Install Dependencies
 
 ```bash
-pip install google-genai python-dotenv pyautogui pyperclip keyboard
+pip install -r requirements.txt
 ```
 
 ### 5. Configure the Gemini API Key
