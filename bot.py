@@ -4,6 +4,8 @@ import time
 import pyperclip
 import keyboard
 
+pyautogui.FAILSAFE = True
+
 
 def is_last_message_from_sender(chat_log, sender_name = "🖤Kritika 크리티카🩷"):
     # Split the chat log to get the last message
@@ -20,6 +22,8 @@ pyautogui.click(1183, 1047)
 time.sleep(1) # Wait for 1 second to ensure the click is registered
 
 while True:
+    last_processed_message = ""
+    
     # Emergency Stop
     if keyboard.is_pressed('esc'):
         print("Stopping chatbot...")
@@ -55,8 +59,8 @@ while True:
         time.sleep(1) # Wait for 1 second to ensure the click is registered
 
         # Step 8: Paste the text
-        pyautogui.hotkey('ctrl', 'v')
-        time.sleep(1) # Wait for 1 second to ensure the paste command is completed
+        # pyautogui.hotkey('ctrl', 'v')
+        # time.sleep(1) # Wait for 1 second to ensure the paste command is completed
 
-        # Step 9: Press Enter
-        pyautogui.press('enter')
+        # # Step 9: Press Enter
+        # pyautogui.press('enter')
