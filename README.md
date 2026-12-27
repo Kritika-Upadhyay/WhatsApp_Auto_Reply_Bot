@@ -16,14 +16,6 @@ Visual demonstrations of the project can be added here.
 
 [Watch the Project Demo](ADD_YOUR_SCREEN_RECORDING_LINK_HERE)
 
-### Screenshots
-
-<!-- Add screenshots inside an assets/screenshots folder and update these paths. -->
-
-![AI-generated WhatsApp reply](assets/screenshots/generated-reply.png)
-
-![Bot running in the terminal](assets/screenshots/terminal-output.png)
-
 ---
 
 ## ✨ Features
