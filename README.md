@@ -58,3 +58,67 @@ The bot follows a simple workflow:
 7. Copies the reply to the clipboard.
 8. Pastes and sends the reply on WhatsApp.
 
+## 📂 Project Structure
+
+```text
+WhatsApp_Auto_Reply_Bot/
+│
+├── bot.py              # Main automation script
+├── Client.py           # Gemini API integration
+├── .env                # Stores the Gemini API key
+├── .gitignore          # Excludes sensitive and unnecessary files
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Kritika-Upadhyay/WhatsApp_Auto_Reply_Bot.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd WhatsApp_Auto_Reply_Bot
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv chatbot_env
+```
+
+Activate it on Windows:
+
+```powershell
+.\chatbot_env\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install google-genai python-dotenv pyautogui pyperclip keyboard
+```
+
+### 5. Configure the Gemini API Key
+
+Create a `.env` file in the project directory and add your API key:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Keep your API key private. Never upload your `.env` file to GitHub.
+
+### 6. Run the Project
+
+Make sure WhatsApp is open and logged in, then run:
+
+```bash
+python bot.py
+```
+
+**Note:** This project uses screen coordinates for mouse automation. The coordinates may need to be adjusted according to your screen resolution and WhatsApp window layout.
+
