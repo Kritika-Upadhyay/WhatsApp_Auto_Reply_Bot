@@ -6,7 +6,10 @@ This project was created as a hands-on learning experience to explore Python aut
 
 ---
 
-## 📸 Demo 
+## 🎥 Project Demo
+
+Watch the screen recording to see the bot in action, from reading
+WhatsApp chat history to generating and sending an AI-powered reply.
 
 
 https://github.com/user-attachments/assets/e361c701-ab3d-4fa3-9944-f6fec880f889
@@ -64,7 +67,10 @@ WhatsApp_Auto_Reply_Bot/
 ├── bot.py              # Main automation script
 ├── Client.py           # Gemini API integration
 ├── .env                # Stores the Gemini API key
-├── .gitignore          # Excludes sensitive and unnecessary files
+├── .gitignore          # Excludes sensitive and unnecessary file
+├── Test.py
+├── get_cursor.py
+├── requirements.txt
 └── README.md
 ```
 
