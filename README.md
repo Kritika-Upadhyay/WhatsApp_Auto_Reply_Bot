@@ -6,15 +6,8 @@ This project was created as a hands-on learning experience to explore Python aut
 
 ---
 
-## 📸 Demo & Screenshots
+## 📸 Demo 
 
-Visual demonstrations of the project can be added here.
-
-### Screen Recording
-
-<!-- Add a link to your project demonstration recording here. -->
-
-[Watch the Project Demo]
 
 https://github.com/user-attachments/assets/e361c701-ab3d-4fa3-9944-f6fec880f889
 
