@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/e361c701-ab3d-4fa3-9944-f6fec880f889
 - **WhatsApp Automation:** Uses PyAutoGUI to interact with WhatsApp through mouse and keyboard automation.
 - **Clipboard Integration:** Uses Pyperclip to copy chat history and paste generated replies.
 - **Chat Validation:** Uses regular expressions to check whether the copied text contains a valid WhatsApp chat format.
-- **Emergency Stop:** Uses PyAutoGUI's failsafe.Move the cursor to the top-left corner to stop automation.
+- **Emergency Stop:** Uses PyAutoGUI's failsafe. Move the cursor to the top-left corner to stop automation.
   
 ---
 
@@ -66,7 +66,6 @@ WhatsApp_Auto_Reply_Bot/
 │
 ├── bot.py              # Main automation script
 ├── Client.py           # Gemini API integration
-├── .env                # Stores the Gemini API key
 ├── .gitignore          # Excludes sensitive and unnecessary file
 ├── Test.py
 ├── get_cursor.py
@@ -106,7 +105,7 @@ python -m venv chatbot_env
 Activate it on Windows:
 
 ```powershell
-.\chatbot_env\Scripts\activate
+.\chatbot_env\Scripts\Activate.ps1
 ```
 
 ### 4. Install Dependencies
@@ -142,6 +141,8 @@ python bot.py
 This project was inspired by a WhatsApp automation tutorial by **CodeWithHarry**.
 
 I followed the tutorial to understand how Python can interact with desktop applications and automate repetitive tasks. Instead of simply copying the code, I worked through the implementation, understood the logic, tested different parts, and made changes to adapt the project to my requirements.
+
+I worked through the tutorial step by step, understood the existing implementation, and adapted it to my requirements by integrating Gemini instead of OpenAI.
 
 ---
 
@@ -179,7 +180,7 @@ Some of the challenges I encountered were:
 
 This is a beginner-level learning project and is not intended to be a production-ready automation tool.
 
-- Chat history is sent to the Gemini API for response generation.Avoid processing sensitive or private conversations withoutappropriate permission.
+- Chat history is sent to the Gemini API for response generation. Avoid processing sensitive or private conversations without appropriate permission.
 - It relies on fixed screen coordinates, so changes in screen layout may affect its functionality.
 - Message detection is based on a basic sender-name check and may not work reliably in every situation.
 - Duplicate replies may occur because robust message tracking has not yet been implemented.
